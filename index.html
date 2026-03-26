@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>የነገዋ ስኬታማ ሴት</title>
+    <link rel="stylesheet" href="a.css">
+</head>
+<body>
+    <div id="main-box">
+        <h1 id="question">የነገዋ ማንነትሽ ምን እንዲሆን ትፈልጊያለሽ? ✨</h1>
+        
+        <div class="options">
+            <button onclick="showFuture('Doctor')">የነገዋ ዶክተር 🩺</button>
+            <button onclick="showFuture('Engineer')">የነገዋ ኢንጂነር 🏗️</button>
+            <button onclick="showFuture('Scientist')">የነገዋ ሳይንቲስት 🧬</button>
+        </div>
+
+         <div id="result" class="hidden">
+            <!-- <img id="a" src="doctor.png"class="profile-pic"> -->
+            <div id="photo-area"></div>
+            <h2 id="result-title"></h2>
+            <p id="result-text"></p>
+            <button onclick="location.reload()">refresh</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
